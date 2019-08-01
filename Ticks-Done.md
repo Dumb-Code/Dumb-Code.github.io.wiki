@@ -1,3 +1,7 @@
+```diff
+- ROUGH DRAFT
+```
+
 Ticks Done describes the amount of ticks done for an animation, starting at 0.   
 
 For example, given an animation of length 5 ticks, `ticksDone = 0` would be the start, `ticksDone = 2.5` would be the middle and `ticksDone = 5` would be the end.
